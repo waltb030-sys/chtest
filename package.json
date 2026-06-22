@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "start": "npx companies-house-mcp --http --port $PORT"
+  },
+  "dependencies": {
+    "companies-house-mcp": "latest"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
